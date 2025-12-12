@@ -1,0 +1,44 @@
+{
+  "name": "@devtools-at/open-graph-generator",
+  "version": "1.0.0",
+  "description": "Generate Open Graph meta tags",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "require": "./dist/index.js",
+      "import": "./dist/index.mjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "open-graph-generator",
+    "devtools",
+    "utility",
+    "converter",
+    "encoder",
+    "decoder"
+  ],
+  "author": "DevTools.at",
+  "license": "MIT",
+  "homepage": "https://devtools.at/tools/open-graph-generator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/devtools-at/open-graph-generator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/devtools-at/open-graph-generator/issues"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.3.0"
+  }
+}
